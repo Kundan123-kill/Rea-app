@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <cache-path name="recap_cards" path="recap_cards/" />
+    <external-path name="external_files" path="." />
+</paths>

@@ -1,0 +1,6 @@
+{
+  "name": "KS Music",
+  "description": "Full-featured offline music player for Android by Kundan Sharma with background playback, equalizer, sleep timer, playlists, monthly recap, and home screen widget.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

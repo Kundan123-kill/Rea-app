@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">KS Music</string>
+    <string name="widget_description">Control KS Music playback directly from your home screen</string>
+</resources>
